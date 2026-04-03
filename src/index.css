@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-novaro-primary: #0f172a;
+  --color-novaro-secondary: #1e293b;
+  --color-novaro-accent: #c8a96b;
+  --color-novaro-bg: #f8fafc;
+  --color-novaro-text: #111827;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-novaro-bg text-novaro-text font-sans antialiased;
+}
